@@ -1,0 +1,373 @@
+=======================================================
+       Welcome to Multi-Utility Toolkit
+=======================================================
+Choose an option:
+1. Datetime and Time Operations
+2. Mathematical Operations
+3. Random Data Generation
+4. Generate Unique Identifiers (UUID)
+5. File Operations (Custom Module)
+6. Explore Module Attributes (dir())
+7. Exit
+=======================================================
+Enter your choice: 1
+
+--- Datetime and Time Operations ---
+1. Display current date and time
+2. Calculate difference between two dates
+3. Format date into custom format
+4. Stopwatch
+5. Countdown Timer
+6. Back to Main Menu
+Enter your choice: 2
+Enter the first date (YYYY-MM-DD): 2005-07-20
+Enter the second date (YYYY-MM-DD): 2027-07-20
+Difference: 8035 days
+
+--- Datetime and Time Operations ---
+1. Display current date and time
+2. Calculate difference between two dates
+3. Format date into custom format
+4. Stopwatch
+5. Countdown Timer
+6. Back to Main Menu
+Enter your choice: 3
+Enter a date (YYYY-MM-DD): 1999-06-17
+
+Custom Formats:
+  ISO Format:        1999-06-17
+  Long Format:       June 17, 1999
+  Short Format:      17/06/1999
+  Day of Week:       Thursday
+  Time-less:         17-Jun-1999
+
+--- Datetime and Time Operations ---
+1. Display current date and time
+2. Calculate difference between two dates
+3. Format date into custom format
+4. Stopwatch
+5. Countdown Timer
+6. Back to Main Menu
+Enter your choice: 4
+
+Stopwatch started. Press Enter to stop...
+
+Elapsed time: 3.63 seconds
+
+--- Datetime and Time Operations ---
+1. Display current date and time
+2. Calculate difference between two dates
+3. Format date into custom format
+4. Stopwatch
+5. Countdown Timer
+6. Back to Main Menu
+Enter your choice: 5
+Enter countdown time in seconds: 3
+
+Countdown started for 3 seconds...
+  1 seconds remaining...
+Time's up!
+
+--- Datetime and Time Operations ---
+1. Display current date and time
+2. Calculate difference between two dates
+3. Format date into custom format
+4. Stopwatch
+5. Countdown Timer
+6. Back to Main Menu
+Enter your choice: 6
+
+Press Enter to continue...
+
+=======================================================
+       Welcome to Multi-Utility Toolkit
+=======================================================
+Choose an option:
+1. Datetime and Time Operations
+2. Mathematical Operations
+3. Random Data Generation
+4. Generate Unique Identifiers (UUID)
+5. File Operations (Custom Module)
+6. Explore Module Attributes (dir())
+7. Exit
+=======================================================
+Enter your choice: 7
+
+Thank you for using the Multi-Utility Toolkit! Goodbye!
+
+============================================================
+Welcome to the Multi-Utility Toolkit!
+============================================================
+This toolkit demonstrates Python's modular structure using
+built-in modules, custom modules, and packages.
+
+
+=======================================================
+       Welcome to Multi-Utility Toolkit
+=======================================================
+Choose an option:
+1. Datetime and Time Operations
+2. Mathematical Operations
+3. Random Data Generation
+4. Generate Unique Identifiers (UUID)
+5. File Operations (Custom Module)
+6. Explore Module Attributes (dir())
+7. Exit
+=======================================================
+Enter your choice: 2
+
+--- Mathematical Operations ---
+1. Calculate Factorial
+2. Solve Compound Interest
+3. Trigonometric Calculations
+4. Area of Geometric Shapes
+5. Unit Conversions
+6. Back to Main Menu
+Enter your choice: 1
+Enter a number: 23
+Factorial: 25852016738884976640000
+
+--- Mathematical Operations ---
+1. Calculate Factorial
+2. Solve Compound Interest
+3. Trigonometric Calculations
+4. Area of Geometric Shapes
+5. Unit Conversions
+6. Back to Main Menu
+Enter your choice: 2
+Enter principal amount: 2000
+Enter rate of interest (in %): 10
+Enter time (in years): 3
+Compound Interest: 2662.00
+Interest Earned: 662.00
+
+--- Mathematical Operations ---
+1. Calculate Factorial
+2. Solve Compound Interest
+3. Trigonometric Calculations
+4. Area of Geometric Shapes
+5. Unit Conversions
+6. Back to Main Menu
+Enter your choice: 3
+Enter angle in degrees: 90
+
+Trigonometric values for 90.0°:
+  sin: 1.0000
+  cos: 0.0000
+  tan: 16331239353195370.0000
+
+--- Mathematical Operations ---
+1. Calculate Factorial
+2. Solve Compound Interest
+3. Trigonometric Calculations
+4. Area of Geometric Shapes
+5. Unit Conversions
+6. Back to Main Menu
+Enter your choice: 6
+
+Press Enter to continue...
+
+=======================================================
+       Welcome to Multi-Utility Toolkit
+=======================================================
+Choose an option:
+1. Datetime and Time Operations
+2. Mathematical Operations
+3. Random Data Generation
+4. Generate Unique Identifiers (UUID)
+5. File Operations (Custom Module)
+6. Explore Module Attributes (dir())
+7. Exit
+=======================================================
+Enter your choice: 3
+
+--- Random Data Generation ---
+1. Generate Random Number
+2. Generate Random List
+3. Create Random Password
+4. Generate Random OTP
+5. Random Sampling from Dataset
+6. Back to Main Menu
+Enter your choice: 1
+Enter lower bound: 2
+Enter upper bound: 4
+Random Number: 3
+
+--- Random Data Generation ---
+1. Generate Random Number
+2. Generate Random List
+3. Create Random Password
+4. Generate Random OTP
+5. Random Sampling from Dataset
+6. Back to Main Menu
+Enter your choice: 3
+Enter password length: 6
+Generated Password: BFwkqO
+
+--- Random Data Generation ---
+1. Generate Random Number
+2. Generate Random List
+3. Create Random Password
+4. Generate Random OTP
+5. Random Sampling from Dataset
+6. Back to Main Menu
+Enter your choice: 4
+Generated OTP: 468623
+
+--- Random Data Generation ---
+1. Generate Random Number
+2. Generate Random List
+3. Create Random Password
+4. Generate Random OTP
+5. Random Sampling from Dataset
+6. Back to Main Menu
+Enter your choice: 6
+
+Press Enter to continue...
+
+=======================================================
+       Welcome to Multi-Utility Toolkit
+=======================================================
+Choose an option:
+1. Datetime and Time Operations
+2. Mathematical Operations
+3. Random Data Generation
+4. Generate Unique Identifiers (UUID)
+5. File Operations (Custom Module)
+6. Explore Module Attributes (dir())
+7. Exit
+=======================================================
+Enter your choice: 4
+
+--- Generate Unique Identifiers (UUID) ---
+1. Generate a single UUID
+2. Generate multiple UUIDs
+3. Back to Main Menu
+Enter your choice: 1
+
+Generated UUID: 3c33cb97-f7e2-4f18-b5af-091db39ecc99
+UUID Version: 4
+UUID String:  3c33cb97-f7e2-4f18-b5af-091db39ecc99
+
+--- Generate Unique Identifiers (UUID) ---
+1. Generate a single UUID
+2. Generate multiple UUIDs
+3. Back to Main Menu
+Enter your choice: 2
+
+Generating UUIDs for different purposes:
+  File ID:    d0be541e-08fd-4bd0-a931-0aeede13dbdf
+  Record ID:  70e422ff-ee77-4ee8-8a17-4cf72bdc76d5
+  Session ID: ef80aa79-7141-40fe-9609-478c8bb6eedb
+
+--- Generate Unique Identifiers (UUID) ---
+1. Generate a single UUID
+2. Generate multiple UUIDs
+3. Back to Main Menu
+Enter your choice: 3
+
+Press Enter to continue...
+
+=======================================================
+       Welcome to Multi-Utility Toolkit
+=======================================================
+Choose an option:
+1. Datetime and Time Operations
+2. Mathematical Operations
+3. Random Data Generation
+4. Generate Unique Identifiers (UUID)
+5. File Operations (Custom Module)
+6. Explore Module Attributes (dir())
+7. Exit
+=======================================================
+Enter your choice: 5
+
+--- File Operations ---
+1. Create a new file
+2. Write to a file
+3. Read from a file
+4. Append to a file
+5. Delete a file
+6. Back to Main Menu
+Enter your choice: 1
+Enter file name: bhumi
+File 'bhumi' created successfully!
+
+--- File Operations ---
+1. Create a new file
+2. Write to a file
+3. Read from a file
+4. Append to a file
+5. Delete a file
+6. Back to Main Menu
+Enter your choice: 3
+Enter file name: bhumi
+
+File Content:
+(File is empty)
+
+--- File Operations ---
+1. Create a new file
+2. Write to a file
+3. Read from a file
+4. Append to a file
+5. Delete a file
+6. Back to Main Menu
+Enter your choice: 4
+Enter file name: bhumi
+Enter data to append: hello dear...
+Data appended successfully!
+
+--- File Operations ---
+1. Create a new file
+2. Write to a file
+3. Read from a file
+4. Append to a file
+5. Delete a file
+6. Back to Main Menu
+Enter your choice: 6
+
+Press Enter to continue...
+
+=======================================================
+       Welcome to Multi-Utility Toolkit
+=======================================================
+Choose an option:
+1. Datetime and Time Operations
+2. Mathematical Operations
+3. Random Data Generation
+4. Generate Unique Identifiers (UUID)
+5. File Operations (Custom Module)
+6. Explore Module Attributes (dir())
+7. Exit
+=======================================================
+Enter your choice: 6
+
+--- Explore Module Attributes (dir()) ---
+Available modules to explore:
+  Built-in: math, random, datetime, time, uuid, string, sys, os
+  Custom:   toolkit_package.file_operations, toolkit_package.math_utilities
+Enter module name to explore: math
+
+Available Attributes in math module:
+['__doc__', '__loader__', '__name__', '__package__', '__spec__', 'acos', 'acosh', 'asin', 'asinh', 'atan', 'atan2', 'atanh', 'cbrt', 'ceil', 'comb', 'copysign', 'cos', 'cosh', 'degrees', 'dist', 'e', 'erf', 'erfc', 'exp', 'exp2', 'expm1', 'fabs', 'factorial', 'floor', 'fma', 'fmod', 'frexp', 'fsum', 'gamma', 'gcd', 'hypot', 'inf', 'isclose', 'isfinite', 'isinf', 'isnan', 'isqrt', 'lcm', 'ldexp', 'lgamma', 'log', 'log10', 'log1p', 'log2', 'modf', 'nan', 'nextafter', 'perm', 'pi', 'pow', 'prod', 'radians', 'remainder', 'sin', 'sinh', 'sqrt', 'sumprod', 'tan', 'tanh', 'tau', 'trunc', 'ulp']
+
+Total attributes: 67
+
+Press Enter to continue...
+
+=======================================================
+       Welcome to Multi-Utility Toolkit
+=======================================================
+Choose an option:
+1. Datetime and Time Operations
+2. Mathematical Operations
+3. Random Data Generation
+4. Generate Unique Identifiers (UUID)
+5. File Operations (Custom Module)
+6. Explore Module Attributes (dir())
+7. Exit
+=======================================================
+Enter your choice: 7
+
+Thank you for using the Multi-Utility Toolkit! Goodbye!
